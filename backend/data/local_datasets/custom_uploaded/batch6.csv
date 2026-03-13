@@ -1,0 +1,494 @@
+tx_id,timestamp,segment,day_type,items,batch_no
+2475,2026-01-14T20:49:00Z,lunch,weekday,"Iced Tea, Sisig Rice",6
+2476,2026-01-11T10:26:00Z,lunch,weekday,"Coffee, Extra Rice, Fries, Sisig Rice",6
+2477,2026-01-06T05:26:00Z,lunch,weekend,"Hotdog, Water",6
+2478,2026-01-06T01:27:00Z,morning,weekend,"Coffee, Extra Sauce, Lumpia, Spaghetti",6
+2479,2026-01-03T05:31:00Z,dinner,weekday,"Chicken Rice, Coffee, Extra Rice, Nuggets",6
+2480,2026-01-04T16:21:00Z,lunch,weekday,Soda,6
+2481,2026-01-11T13:34:00Z,dinner,weekend,"Burger, Water",6
+2482,2026-01-14T22:30:00Z,dinner,weekday,Chicken Rice,6
+2483,2026-01-09T07:39:00Z,lunch,weekend,"Burger, Donut",6
+2484,2026-01-11T21:19:00Z,lunch,weekday,"Extra Rice, Sisig Rice",6
+2485,2026-01-09T09:03:00Z,lunch,weekday,"Chicken Rice, Lumpia, Soda",6
+2486,2026-01-03T11:43:00Z,dinner,weekend,"Spaghetti, Sundae, Water",6
+2487,2026-01-10T13:26:00Z,morning,weekday,"Burger, Coffee, Fries",6
+2488,2026-01-08T10:12:00Z,lunch,weekday,"Burger, Lumpia",6
+2489,2026-01-09T11:06:00Z,lunch,weekday,"Chicken Rice, Soda",6
+2490,2026-01-04T11:49:00Z,dinner,weekend,"Hotdog, Iced Tea",6
+2491,2026-01-04T08:47:00Z,morning,weekday,"Coffee, Fries",6
+2492,2026-01-13T10:16:00Z,lunch,weekday,"Donut, Fries, Hotdog",6
+2493,2026-01-11T01:26:00Z,dinner,weekday,"Chicken Rice, Extra Rice, Water",6
+2494,2026-01-14T20:07:00Z,lunch,weekday,Hotdog,6
+2495,2026-01-05T10:11:00Z,lunch,weekday,Sundae,6
+2496,2026-01-08T23:53:00Z,lunch,weekday,Coffee,6
+2497,2026-01-10T15:28:00Z,lunch,weekday,Burger,6
+2498,2026-01-14T10:35:00Z,dinner,weekday,"Chicken Rice, Iced Tea",6
+2499,2026-01-13T14:29:00Z,dinner,weekday,"Extra Rice, Sisig Rice, Soda",6
+2500,2026-01-11T18:04:00Z,lunch,weekend,"Chicken Rice, Donut, Lumpia, Water",6
+2501,2026-01-14T15:04:00Z,morning,weekday,"Burger, Donut",6
+2502,2026-01-02T07:57:00Z,dinner,weekday,"Sisig Rice, Soda, Sundae",6
+2503,2026-01-02T17:57:00Z,morning,weekday,"Extra Sauce, Hotdog, Water",6
+2504,2026-01-07T20:25:00Z,lunch,weekend,Burger,6
+2505,2026-01-04T17:02:00Z,lunch,weekday,"Chicken Rice, Fries, Iced Tea",6
+2506,2026-01-13T12:58:00Z,morning,weekday,Hotdog,6
+2507,2026-01-12T21:41:00Z,dinner,weekend,"Extra Rice, Fries, Iced Tea, Sisig Rice",6
+2508,2026-01-02T18:55:00Z,dinner,weekday,"Burger, Lumpia, Sundae",6
+2509,2026-01-06T18:10:00Z,lunch,weekend,"Burger, Fries, Iced Tea",6
+2510,2026-01-07T07:29:00Z,morning,weekday,Spaghetti,6
+2511,2026-01-07T09:55:00Z,dinner,weekday,"Chicken Rice, Nuggets, Sundae",6
+2512,2026-01-05T05:06:00Z,morning,weekend,Sisig Rice,6
+2513,2026-01-09T05:17:00Z,lunch,weekend,"Chicken Rice, Extra Rice, Fries, Iced Tea",6
+2514,2026-01-13T14:30:00Z,dinner,weekday,"Hotdog, Iced Tea",6
+2515,2026-01-03T09:26:00Z,lunch,weekend,Extra Sauce,6
+2516,2026-01-09T06:38:00Z,lunch,weekday,"Burger, Soda",6
+2517,2026-01-07T05:04:00Z,dinner,weekday,"Spaghetti, Water",6
+2518,2026-01-11T08:17:00Z,dinner,weekend,Soda,6
+2519,2026-01-08T10:33:00Z,morning,weekday,"Fries, Iced Tea, Sisig Rice",6
+2520,2026-01-06T22:54:00Z,morning,weekday,"Burger, Extra Sauce",6
+2521,2026-01-09T13:31:00Z,lunch,weekend,"Burger, Extra Sauce",6
+2522,2026-01-03T11:44:00Z,lunch,weekday,"Donut, Extra Sauce, Sisig Rice",6
+2523,2026-01-09T00:39:00Z,lunch,weekday,"Chicken Rice, Fries, Soda",6
+2524,2026-01-09T15:50:00Z,dinner,weekday,"Chicken Rice, Iced Tea",6
+2525,2026-01-03T14:30:00Z,morning,weekday,Soda,6
+2526,2026-01-14T09:07:00Z,lunch,weekday,Chicken Rice,6
+2527,2026-01-08T17:26:00Z,morning,weekday,"Coffee, Hotdog",6
+2528,2026-01-06T03:21:00Z,morning,weekday,Sundae,6
+2529,2026-01-02T17:52:00Z,lunch,weekend,"Chicken Rice, Iced Tea",6
+2530,2026-01-01T10:09:00Z,lunch,weekday,"Chicken Rice, Iced Tea, Nuggets",6
+2531,2026-01-14T23:33:00Z,lunch,weekday,Chicken Rice,6
+2532,2026-01-10T08:03:00Z,dinner,weekend,"Extra Sauce, Fries",6
+2533,2026-01-03T14:01:00Z,lunch,weekend,"Burger, Water",6
+2534,2026-01-13T12:45:00Z,morning,weekday,Iced Tea,6
+2535,2026-01-10T06:16:00Z,morning,weekend,"Donut, Iced Tea",6
+2536,2026-01-03T17:53:00Z,dinner,weekday,Water,6
+2537,2026-01-14T07:07:00Z,lunch,weekend,"Extra Sauce, Lumpia",6
+2538,2026-01-03T13:41:00Z,dinner,weekend,Coffee,6
+2539,2026-01-01T11:30:00Z,lunch,weekday,Spaghetti,6
+2540,2026-01-09T06:10:00Z,lunch,weekend,"Lumpia, Sisig Rice",6
+2541,2026-01-06T08:35:00Z,dinner,weekday,"Burger, Iced Tea",6
+2542,2026-01-11T17:16:00Z,lunch,weekend,Extra Sauce,6
+2543,2026-01-13T11:07:00Z,dinner,weekend,"Chicken Rice, Extra Rice, Fries",6
+2544,2026-01-02T20:54:00Z,dinner,weekday,"Burger, Donut, Extra Sauce, Soda",6
+2545,2026-01-04T00:54:00Z,morning,weekday,"Soda, Spaghetti",6
+2546,2026-01-01T12:32:00Z,lunch,weekday,"Iced Tea, Lumpia, Sisig Rice",6
+2547,2026-01-04T09:30:00Z,dinner,weekday,"Donut, Lumpia, Sisig Rice",6
+2548,2026-01-05T14:56:00Z,morning,weekday,"Coffee, Lumpia",6
+2549,2026-01-05T07:25:00Z,morning,weekend,"Hotdog, Soda",6
+2550,2026-01-01T05:38:00Z,lunch,weekday,"Hotdog, Soda",6
+2551,2026-01-11T17:11:00Z,lunch,weekend,Lumpia,6
+2552,2026-01-09T16:02:00Z,dinner,weekend,Extra Sauce,6
+2553,2026-01-08T05:17:00Z,lunch,weekday,"Nuggets, Soda, Spaghetti",6
+2554,2026-01-10T18:53:00Z,dinner,weekday,Hotdog,6
+2555,2026-01-04T10:36:00Z,lunch,weekend,"Iced Tea, Sisig Rice",6
+2556,2026-01-12T06:17:00Z,lunch,weekend,"Chicken Rice, Donut, Iced Tea, Nuggets",6
+2557,2026-01-12T13:50:00Z,morning,weekday,"Chicken Rice, Coffee, Extra Rice, Sundae",6
+2558,2026-01-08T11:29:00Z,dinner,weekday,"Burger, Extra Sauce, Nuggets, Sundae",6
+2559,2026-01-11T22:03:00Z,morning,weekday,"Coffee, Hotdog, Sundae",6
+2560,2026-01-13T22:50:00Z,lunch,weekend,Burger,6
+2561,2026-01-05T01:13:00Z,morning,weekend,Iced Tea,6
+2562,2026-01-10T20:07:00Z,morning,weekend,"Burger, Extra Sauce, Nuggets, Water",6
+2563,2026-01-13T19:30:00Z,dinner,weekend,"Donut, Iced Tea, Nuggets",6
+2564,2026-01-04T12:41:00Z,lunch,weekday,"Chicken Rice, Nuggets, Soda",6
+2565,2026-01-07T20:03:00Z,dinner,weekday,"Burger, Iced Tea",6
+2566,2026-01-12T10:56:00Z,dinner,weekday,"Burger, Donut, Fries, Iced Tea",6
+2567,2026-01-11T05:43:00Z,morning,weekday,"Nuggets, Spaghetti",6
+2568,2026-01-03T10:04:00Z,lunch,weekday,Fries,6
+2569,2026-01-12T01:48:00Z,lunch,weekday,Burger,6
+2570,2026-01-01T08:40:00Z,lunch,weekend,"Extra Rice, Sisig Rice",6
+2571,2026-01-04T08:55:00Z,lunch,weekday,Extra Rice,6
+2572,2026-01-05T13:57:00Z,lunch,weekday,Burger,6
+2573,2026-01-07T14:48:00Z,lunch,weekend,"Fries, Hotdog, Water",6
+2574,2026-01-13T14:09:00Z,morning,weekday,Water,6
+2575,2026-01-10T23:16:00Z,morning,weekend,"Chicken Rice, Coffee, Donut, Nuggets",6
+2576,2026-01-09T21:11:00Z,morning,weekday,"Coffee, Extra Sauce",6
+2577,2026-01-02T23:04:00Z,dinner,weekend,Sisig Rice,6
+2578,2026-01-09T02:59:00Z,lunch,weekday,Iced Tea,6
+2579,2026-01-08T17:51:00Z,lunch,weekday,"Fries, Water",6
+2580,2026-01-02T03:32:00Z,dinner,weekend,Chicken Rice,6
+2581,2026-01-01T22:55:00Z,dinner,weekday,"Iced Tea, Sisig Rice",6
+2582,2026-01-04T12:15:00Z,lunch,weekday,"Burger, Water",6
+2583,2026-01-12T11:48:00Z,lunch,weekday,"Iced Tea, Sisig Rice",6
+2584,2026-01-10T18:11:00Z,morning,weekday,"Hotdog, Water",6
+2585,2026-01-02T14:00:00Z,lunch,weekday,"Fries, Sisig Rice, Sundae",6
+2586,2026-01-02T07:34:00Z,morning,weekday,Iced Tea,6
+2587,2026-01-08T03:19:00Z,dinner,weekend,"Lumpia, Sisig Rice",6
+2588,2026-01-11T01:28:00Z,dinner,weekday,"Chicken Rice, Extra Rice",6
+2589,2026-01-13T07:20:00Z,lunch,weekend,"Chicken Rice, Fries, Iced Tea",6
+2590,2026-01-07T21:59:00Z,lunch,weekday,"Chicken Rice, Fries",6
+2591,2026-01-01T02:50:00Z,dinner,weekend,"Burger, Extra Sauce, Fries, Soda",6
+2592,2026-01-07T11:23:00Z,lunch,weekend,"Spaghetti, Water",6
+2593,2026-01-10T16:29:00Z,lunch,weekend,"Burger, Donut, Fries, Water",6
+2594,2026-01-07T00:00:00Z,dinner,weekday,"Iced Tea, Nuggets, Sisig Rice",6
+2595,2026-01-09T09:42:00Z,morning,weekday,"Fries, Sisig Rice",6
+2596,2026-01-12T01:22:00Z,dinner,weekday,"Donut, Iced Tea, Nuggets",6
+2597,2026-01-10T12:03:00Z,morning,weekday,Hotdog,6
+2598,2026-01-11T05:43:00Z,lunch,weekday,"Hotdog, Sundae, Water",6
+2599,2026-01-03T00:20:00Z,lunch,weekday,"Burger, Extra Sauce, Lumpia, Soda",6
+2600,2026-01-02T04:52:00Z,dinner,weekday,"Extra Rice, Sisig Rice, Sundae",6
+2601,2026-01-14T04:30:00Z,dinner,weekday,"Chicken Rice, Soda",6
+2602,2026-01-06T20:27:00Z,lunch,weekend,"Chicken Rice, Nuggets, Water",6
+2603,2026-01-02T07:56:00Z,morning,weekend,"Coffee, Extra Sauce, Hotdog, Lumpia",6
+2604,2026-01-12T05:13:00Z,lunch,weekday,"Spaghetti, Sundae, Water",6
+2605,2026-01-01T10:10:00Z,lunch,weekday,"Iced Tea, Sundae",6
+2606,2026-01-13T07:09:00Z,lunch,weekend,"Fries, Hotdog, Sundae, Water",6
+2607,2026-01-04T19:24:00Z,dinner,weekend,"Chicken Rice, Donut",6
+2608,2026-01-02T00:50:00Z,morning,weekend,"Chicken Rice, Nuggets",6
+2609,2026-01-05T19:09:00Z,morning,weekday,Burger,6
+2610,2026-01-11T11:06:00Z,lunch,weekend,"Extra Sauce, Iced Tea, Sisig Rice",6
+2611,2026-01-12T03:02:00Z,dinner,weekday,"Sundae, Water",6
+2612,2026-01-09T13:33:00Z,dinner,weekday,"Iced Tea, Sisig Rice",6
+2613,2026-01-01T10:48:00Z,dinner,weekday,"Nuggets, Sisig Rice",6
+2614,2026-01-01T20:05:00Z,dinner,weekday,"Burger, Extra Sauce",6
+2615,2026-01-13T20:57:00Z,lunch,weekend,"Burger, Lumpia, Water",6
+2616,2026-01-07T05:49:00Z,lunch,weekday,"Chicken Rice, Lumpia",6
+2617,2026-01-06T02:37:00Z,lunch,weekend,"Coffee, Nuggets, Spaghetti",6
+2618,2026-01-10T15:27:00Z,morning,weekend,"Hotdog, Water",6
+2619,2026-01-11T18:38:00Z,dinner,weekend,"Donut, Fries, Hotdog, Soda",6
+2620,2026-01-11T03:49:00Z,morning,weekday,Hotdog,6
+2621,2026-01-10T19:50:00Z,lunch,weekday,"Burger, Fries, Water",6
+2622,2026-01-01T05:47:00Z,morning,weekday,"Hotdog, Iced Tea",6
+2623,2026-01-01T06:42:00Z,lunch,weekday,"Donut, Sisig Rice, Soda",6
+2624,2026-01-02T00:04:00Z,lunch,weekday,"Burger, Fries, Soda",6
+2625,2026-01-07T14:57:00Z,morning,weekday,"Extra Sauce, Lumpia, Spaghetti",6
+2626,2026-01-05T13:25:00Z,lunch,weekday,"Sisig Rice, Soda",6
+2627,2026-01-08T15:18:00Z,lunch,weekday,"Burger, Soda",6
+2628,2026-01-05T20:24:00Z,lunch,weekday,"Chicken Rice, Fries, Sundae",6
+2629,2026-01-13T14:56:00Z,morning,weekday,Burger,6
+2630,2026-01-13T14:50:00Z,morning,weekday,"Chicken Rice, Extra Rice, Fries, Sundae",6
+2631,2026-01-11T09:08:00Z,morning,weekday,"Coffee, Hotdog, Nuggets",6
+2632,2026-01-03T23:25:00Z,morning,weekend,Spaghetti,6
+2633,2026-01-08T10:57:00Z,dinner,weekday,"Coffee, Extra Sauce, Fries, Hotdog",6
+2634,2026-01-14T23:48:00Z,morning,weekday,"Burger, Coffee",6
+2635,2026-01-12T06:13:00Z,morning,weekday,"Coffee, Sisig Rice",6
+2636,2026-01-09T13:56:00Z,lunch,weekday,"Extra Rice, Iced Tea, Sisig Rice",6
+2637,2026-01-10T16:42:00Z,lunch,weekend,"Chicken Rice, Iced Tea, Nuggets",6
+2638,2026-01-13T10:32:00Z,lunch,weekday,"Chicken Rice, Fries, Iced Tea, Sundae",6
+2639,2026-01-07T05:53:00Z,lunch,weekend,"Donut, Fries, Iced Tea",6
+2640,2026-01-08T21:18:00Z,morning,weekday,Spaghetti,6
+2641,2026-01-10T01:05:00Z,dinner,weekday,Chicken Rice,6
+2642,2026-01-10T18:10:00Z,morning,weekday,Nuggets,6
+2643,2026-01-09T01:41:00Z,dinner,weekday,"Chicken Rice, Iced Tea, Sundae",6
+2644,2026-01-04T11:56:00Z,lunch,weekday,"Chicken Rice, Extra Sauce",6
+2645,2026-01-02T10:47:00Z,dinner,weekend,Sisig Rice,6
+2646,2026-01-05T05:57:00Z,lunch,weekday,"Chicken Rice, Extra Sauce, Fries, Water",6
+2647,2026-01-10T08:23:00Z,morning,weekend,"Coffee, Extra Sauce, Hotdog",6
+2648,2026-01-11T19:17:00Z,lunch,weekend,"Chicken Rice, Lumpia",6
+2649,2026-01-10T02:02:00Z,morning,weekday,Hotdog,6
+2650,2026-01-07T18:26:00Z,lunch,weekday,"Chicken Rice, Fries, Soda",6
+2651,2026-01-06T10:54:00Z,lunch,weekend,Hotdog,6
+2652,2026-01-13T13:54:00Z,dinner,weekday,"Lumpia, Soda",6
+2653,2026-01-11T12:15:00Z,morning,weekday,"Chicken Rice, Extra Rice, Fries",6
+2654,2026-01-02T13:15:00Z,lunch,weekday,"Iced Tea, Lumpia",6
+2655,2026-01-09T21:27:00Z,morning,weekday,"Extra Rice, Hotdog, Nuggets, Water",6
+2656,2026-01-02T02:04:00Z,morning,weekday,"Hotdog, Soda",6
+2657,2026-01-06T16:22:00Z,dinner,weekend,"Extra Rice, Fries, Sisig Rice, Sundae",6
+2658,2026-01-04T19:41:00Z,lunch,weekday,"Chicken Rice, Extra Sauce, Fries",6
+2659,2026-01-06T06:55:00Z,dinner,weekday,"Sisig Rice, Soda",6
+2660,2026-01-02T12:46:00Z,morning,weekday,"Donut, Hotdog, Water",6
+2661,2026-01-06T17:35:00Z,dinner,weekday,Chicken Rice,6
+2662,2026-01-01T07:15:00Z,dinner,weekday,"Burger, Fries",6
+2663,2026-01-05T14:19:00Z,morning,weekday,"Coffee, Extra Sauce",6
+2664,2026-01-01T21:37:00Z,morning,weekday,"Coffee, Spaghetti",6
+2665,2026-01-06T15:37:00Z,lunch,weekend,"Fries, Hotdog, Water",6
+2666,2026-01-04T05:17:00Z,dinner,weekday,"Donut, Extra Rice, Iced Tea, Sisig Rice",6
+2667,2026-01-05T11:52:00Z,dinner,weekday,"Chicken Rice, Nuggets",6
+2668,2026-01-11T01:03:00Z,morning,weekday,"Coffee, Donut, Hotdog, Nuggets",6
+2669,2026-01-14T13:02:00Z,lunch,weekday,Soda,6
+2670,2026-01-05T10:53:00Z,lunch,weekday,"Chicken Rice, Iced Tea",6
+2671,2026-01-09T11:47:00Z,morning,weekday,Chicken Rice,6
+2672,2026-01-08T22:22:00Z,lunch,weekday,"Extra Sauce, Sundae, Water",6
+2673,2026-01-01T15:25:00Z,lunch,weekday,"Extra Rice, Sisig Rice",6
+2674,2026-01-09T17:54:00Z,lunch,weekday,Chicken Rice,6
+2675,2026-01-09T17:03:00Z,lunch,weekday,"Iced Tea, Lumpia",6
+2676,2026-01-05T18:25:00Z,lunch,weekday,"Nuggets, Spaghetti",6
+2677,2026-01-10T19:21:00Z,dinner,weekday,"Fries, Spaghetti",6
+2678,2026-01-05T08:47:00Z,morning,weekday,"Coffee, Extra Rice, Hotdog",6
+2679,2026-01-14T07:50:00Z,lunch,weekend,"Fries, Sisig Rice, Water",6
+2680,2026-01-01T03:57:00Z,morning,weekday,"Burger, Coffee, Extra Rice",6
+2681,2026-01-08T19:21:00Z,lunch,weekday,Soda,6
+2682,2026-01-11T09:32:00Z,dinner,weekend,Fries,6
+2683,2026-01-11T06:48:00Z,dinner,weekday,"Iced Tea, Spaghetti",6
+2684,2026-01-11T02:39:00Z,lunch,weekday,Water,6
+2685,2026-01-03T06:51:00Z,morning,weekday,"Coffee, Spaghetti",6
+2686,2026-01-13T11:41:00Z,dinner,weekday,"Burger, Extra Rice, Soda",6
+2687,2026-01-03T00:50:00Z,dinner,weekday,Extra Rice,6
+2688,2026-01-04T02:08:00Z,morning,weekend,"Lumpia, Spaghetti, Water",6
+2689,2026-01-09T16:25:00Z,dinner,weekday,"Extra Rice, Iced Tea, Sisig Rice",6
+2690,2026-01-03T15:24:00Z,lunch,weekend,"Donut, Fries, Iced Tea",6
+2691,2026-01-09T07:21:00Z,lunch,weekday,"Chicken Rice, Donut, Nuggets",6
+2692,2026-01-05T23:33:00Z,dinner,weekend,"Iced Tea, Lumpia, Sisig Rice",6
+2693,2026-01-03T19:25:00Z,lunch,weekday,Burger,6
+2694,2026-01-06T02:55:00Z,lunch,weekend,"Donut, Extra Sauce, Iced Tea, Sisig Rice",6
+2695,2026-01-13T11:14:00Z,dinner,weekday,"Lumpia, Soda",6
+2696,2026-01-13T11:17:00Z,lunch,weekday,"Chicken Rice, Iced Tea",6
+2697,2026-01-04T03:07:00Z,lunch,weekday,Chicken Rice,6
+2698,2026-01-04T08:36:00Z,lunch,weekday,"Nuggets, Water",6
+2699,2026-01-04T09:08:00Z,lunch,weekend,"Burger, Extra Sauce, Iced Tea",6
+2700,2026-01-03T00:56:00Z,lunch,weekday,"Hotdog, Soda",6
+2701,2026-01-06T02:50:00Z,dinner,weekend,"Donut, Fries, Hotdog",6
+2702,2026-01-07T18:56:00Z,morning,weekday,"Donut, Hotdog",6
+2703,2026-01-05T17:18:00Z,lunch,weekday,"Donut, Extra Rice, Lumpia, Spaghetti",6
+2704,2026-01-02T23:57:00Z,dinner,weekend,"Chicken Rice, Soda, Sundae",6
+2705,2026-01-02T01:12:00Z,lunch,weekend,Soda,6
+2706,2026-01-13T05:56:00Z,dinner,weekday,"Sisig Rice, Soda",6
+2707,2026-01-07T07:29:00Z,lunch,weekday,"Burger, Extra Rice, Iced Tea",6
+2708,2026-01-13T04:40:00Z,morning,weekday,"Coffee, Fries, Hotdog",6
+2709,2026-01-04T11:49:00Z,morning,weekday,"Coffee, Sisig Rice",6
+2710,2026-01-03T00:35:00Z,lunch,weekend,"Iced Tea, Spaghetti",6
+2711,2026-01-07T23:25:00Z,lunch,weekday,"Extra Sauce, Iced Tea, Lumpia, Sisig Rice",6
+2712,2026-01-08T20:30:00Z,lunch,weekend,"Chicken Rice, Donut, Fries, Iced Tea",6
+2713,2026-01-03T21:00:00Z,dinner,weekday,"Chicken Rice, Nuggets",6
+2714,2026-01-10T23:43:00Z,morning,weekday,"Spaghetti, Water",6
+2715,2026-01-07T22:55:00Z,dinner,weekend,"Hotdog, Water",6
+2716,2026-01-12T05:09:00Z,lunch,weekday,"Burger, Extra Sauce, Sundae",6
+2717,2026-01-13T02:45:00Z,dinner,weekday,Donut,6
+2718,2026-01-13T00:25:00Z,lunch,weekday,Spaghetti,6
+2719,2026-01-12T16:32:00Z,lunch,weekday,"Burger, Extra Sauce",6
+2720,2026-01-07T14:24:00Z,lunch,weekday,"Burger, Nuggets",6
+2721,2026-01-12T02:39:00Z,lunch,weekday,Extra Rice,6
+2722,2026-01-02T22:16:00Z,morning,weekday,"Extra Sauce, Hotdog, Water",6
+2723,2026-01-13T04:57:00Z,lunch,weekend,"Nuggets, Spaghetti, Water",6
+2724,2026-01-10T13:57:00Z,dinner,weekday,Sundae,6
+2725,2026-01-08T09:25:00Z,dinner,weekend,"Burger, Fries, Soda",6
+2726,2026-01-08T19:56:00Z,dinner,weekend,"Sisig Rice, Sundae",6
+2727,2026-01-10T18:15:00Z,lunch,weekend,"Coffee, Sisig Rice",6
+2728,2026-01-03T08:17:00Z,morning,weekday,"Extra Sauce, Hotdog",6
+2729,2026-01-05T13:01:00Z,dinner,weekday,"Fries, Soda, Spaghetti, Sundae",6
+2730,2026-01-07T03:02:00Z,morning,weekday,"Fries, Hotdog, Water",6
+2731,2026-01-07T09:00:00Z,lunch,weekend,"Fries, Hotdog",6
+2732,2026-01-09T05:21:00Z,dinner,weekday,"Fries, Iced Tea, Spaghetti",6
+2733,2026-01-05T09:21:00Z,dinner,weekday,Nuggets,6
+2734,2026-01-10T12:23:00Z,dinner,weekend,Nuggets,6
+2735,2026-01-02T09:12:00Z,dinner,weekday,"Extra Rice, Iced Tea, Spaghetti",6
+2736,2026-01-09T21:07:00Z,dinner,weekday,"Chicken Rice, Extra Sauce",6
+2737,2026-01-12T22:45:00Z,lunch,weekday,"Burger, Soda",6
+2738,2026-01-07T07:41:00Z,lunch,weekend,"Hotdog, Iced Tea",6
+2739,2026-01-08T09:15:00Z,dinner,weekday,"Donut, Sisig Rice, Water",6
+2740,2026-01-07T08:44:00Z,morning,weekday,"Coffee, Fries, Sisig Rice",6
+2741,2026-01-14T18:03:00Z,morning,weekend,"Donut, Spaghetti",6
+2742,2026-01-04T09:00:00Z,lunch,weekend,"Hotdog, Sundae, Water",6
+2743,2026-01-05T01:03:00Z,dinner,weekday,Fries,6
+2744,2026-01-01T06:26:00Z,dinner,weekday,"Burger, Soda",6
+2745,2026-01-14T15:28:00Z,lunch,weekday,"Sisig Rice, Sundae",6
+2746,2026-01-11T02:39:00Z,morning,weekend,"Coffee, Lumpia",6
+2747,2026-01-10T10:48:00Z,dinner,weekday,"Burger, Extra Sauce, Iced Tea, Sundae",6
+2748,2026-01-03T13:23:00Z,morning,weekend,"Coffee, Hotdog, Lumpia",6
+2749,2026-01-05T01:14:00Z,lunch,weekend,"Extra Rice, Iced Tea, Nuggets, Spaghetti",6
+2750,2026-01-07T04:03:00Z,lunch,weekday,Chicken Rice,6
+2751,2026-01-04T08:03:00Z,dinner,weekday,Sundae,6
+2752,2026-01-05T03:19:00Z,lunch,weekday,Spaghetti,6
+2753,2026-01-09T17:16:00Z,dinner,weekday,"Chicken Rice, Extra Sauce",6
+2754,2026-01-05T23:47:00Z,lunch,weekday,"Chicken Rice, Nuggets",6
+2755,2026-01-04T04:06:00Z,dinner,weekday,"Extra Sauce, Soda, Spaghetti",6
+2756,2026-01-03T16:01:00Z,lunch,weekday,Spaghetti,6
+2757,2026-01-04T05:09:00Z,dinner,weekday,Coffee,6
+2758,2026-01-10T08:44:00Z,morning,weekday,"Soda, Spaghetti",6
+2759,2026-01-11T08:06:00Z,dinner,weekday,Donut,6
+2760,2026-01-03T20:20:00Z,lunch,weekend,"Fries, Water",6
+2761,2026-01-10T05:14:00Z,dinner,weekday,"Chicken Rice, Extra Sauce",6
+2762,2026-01-02T11:40:00Z,dinner,weekday,"Extra Rice, Iced Tea, Nuggets, Sisig Rice",6
+2763,2026-01-12T00:13:00Z,morning,weekday,"Extra Rice, Soda",6
+2764,2026-01-03T05:10:00Z,morning,weekday,"Donut, Nuggets, Water",6
+2765,2026-01-04T10:45:00Z,lunch,weekend,Fries,6
+2766,2026-01-14T20:27:00Z,lunch,weekday,"Iced Tea, Spaghetti, Sundae",6
+2767,2026-01-09T19:41:00Z,lunch,weekend,"Iced Tea, Sisig Rice",6
+2768,2026-01-02T23:36:00Z,morning,weekend,"Coffee, Fries, Spaghetti",6
+2769,2026-01-06T19:49:00Z,lunch,weekday,"Fries, Hotdog, Soda",6
+2770,2026-01-06T23:32:00Z,dinner,weekend,Hotdog,6
+2771,2026-01-04T14:24:00Z,dinner,weekend,"Extra Rice, Spaghetti, Water",6
+2772,2026-01-05T02:27:00Z,lunch,weekend,"Nuggets, Sisig Rice",6
+2773,2026-01-11T20:04:00Z,dinner,weekend,Fries,6
+2774,2026-01-10T18:53:00Z,morning,weekday,Coffee,6
+2775,2026-01-10T13:13:00Z,dinner,weekday,Extra Rice,6
+2776,2026-01-13T04:27:00Z,lunch,weekday,"Donut, Lumpia, Sisig Rice, Water",6
+2777,2026-01-08T08:48:00Z,lunch,weekday,Spaghetti,6
+2778,2026-01-10T05:56:00Z,lunch,weekend,"Lumpia, Sisig Rice",6
+2779,2026-01-01T08:50:00Z,morning,weekend,Coffee,6
+2780,2026-01-08T15:24:00Z,lunch,weekday,"Burger, Coffee, Fries",6
+2781,2026-01-03T06:11:00Z,morning,weekday,"Burger, Coffee, Nuggets",6
+2782,2026-01-12T10:54:00Z,dinner,weekend,Extra Rice,6
+2783,2026-01-10T09:31:00Z,lunch,weekday,"Chicken Rice, Extra Sauce, Fries, Soda",6
+2784,2026-01-07T23:52:00Z,dinner,weekday,Chicken Rice,6
+2785,2026-01-14T15:39:00Z,dinner,weekend,"Burger, Donut, Fries",6
+2786,2026-01-09T21:13:00Z,lunch,weekday,"Chicken Rice, Extra Sauce, Iced Tea",6
+2787,2026-01-06T22:07:00Z,dinner,weekday,"Iced Tea, Lumpia",6
+2788,2026-01-11T07:47:00Z,dinner,weekday,Spaghetti,6
+2789,2026-01-06T22:15:00Z,lunch,weekend,"Iced Tea, Sisig Rice",6
+2790,2026-01-04T05:27:00Z,lunch,weekday,"Donut, Soda",6
+2791,2026-01-05T18:50:00Z,lunch,weekend,"Chicken Rice, Nuggets, Sundae, Water",6
+2792,2026-01-12T00:16:00Z,lunch,weekday,"Extra Sauce, Fries, Spaghetti, Sundae",6
+2793,2026-01-05T22:07:00Z,dinner,weekday,"Chicken Rice, Iced Tea",6
+2794,2026-01-08T22:21:00Z,dinner,weekday,"Hotdog, Water",6
+2795,2026-01-09T22:32:00Z,dinner,weekday,"Extra Sauce, Sisig Rice, Water",6
+2796,2026-01-03T10:44:00Z,morning,weekend,"Burger, Coffee, Fries",6
+2797,2026-01-13T01:43:00Z,lunch,weekday,"Chicken Rice, Fries, Iced Tea",6
+2798,2026-01-03T18:47:00Z,lunch,weekday,"Fries, Hotdog",6
+2799,2026-01-07T07:51:00Z,morning,weekday,"Extra Rice, Fries, Hotdog, Water",6
+2800,2026-01-02T03:07:00Z,dinner,weekend,"Sisig Rice, Soda",6
+2801,2026-01-14T02:26:00Z,dinner,weekday,"Fries, Iced Tea",6
+2802,2026-01-07T20:23:00Z,dinner,weekend,"Extra Rice, Sisig Rice, Sundae, Water",6
+2803,2026-01-03T18:18:00Z,lunch,weekend,"Chicken Rice, Nuggets, Soda",6
+2804,2026-01-03T00:04:00Z,dinner,weekend,"Burger, Lumpia",6
+2805,2026-01-03T12:30:00Z,morning,weekend,Spaghetti,6
+2806,2026-01-08T06:23:00Z,morning,weekday,"Nuggets, Sisig Rice",6
+2807,2026-01-07T09:12:00Z,dinner,weekend,"Nuggets, Sundae",6
+2808,2026-01-05T16:26:00Z,lunch,weekday,"Hotdog, Iced Tea",6
+2809,2026-01-14T10:30:00Z,lunch,weekday,Burger,6
+2810,2026-01-09T06:35:00Z,dinner,weekday,"Extra Rice, Spaghetti",6
+2811,2026-01-11T11:44:00Z,lunch,weekday,"Burger, Iced Tea, Nuggets",6
+2812,2026-01-02T21:54:00Z,dinner,weekday,"Iced Tea, Sisig Rice",6
+2813,2026-01-05T07:27:00Z,lunch,weekday,"Chicken Rice, Fries, Iced Tea",6
+2814,2026-01-06T10:23:00Z,lunch,weekday,Iced Tea,6
+2815,2026-01-05T16:20:00Z,morning,weekday,"Fries, Sisig Rice",6
+2816,2026-01-06T10:19:00Z,morning,weekday,"Iced Tea, Lumpia, Sisig Rice",6
+2817,2026-01-04T21:14:00Z,morning,weekday,"Coffee, Extra Sauce, Hotdog",6
+2818,2026-01-06T04:40:00Z,lunch,weekend,"Fries, Soda, Spaghetti",6
+2819,2026-01-12T01:41:00Z,lunch,weekday,"Burger, Water",6
+2820,2026-01-07T03:25:00Z,lunch,weekday,"Hotdog, Soda",6
+2821,2026-01-03T00:45:00Z,lunch,weekday,"Donut, Extra Sauce, Spaghetti",6
+2822,2026-01-12T23:45:00Z,morning,weekend,Spaghetti,6
+2823,2026-01-03T19:09:00Z,morning,weekend,"Coffee, Fries, Hotdog",6
+2824,2026-01-04T10:02:00Z,lunch,weekday,Lumpia,6
+2825,2026-01-12T02:42:00Z,lunch,weekday,"Burger, Fries, Iced Tea",6
+2826,2026-01-02T22:58:00Z,lunch,weekday,"Burger, Iced Tea, Lumpia",6
+2827,2026-01-10T01:58:00Z,dinner,weekday,"Chicken Rice, Extra Sauce, Fries",6
+2828,2026-01-05T12:57:00Z,dinner,weekday,"Hotdog, Soda",6
+2829,2026-01-12T11:09:00Z,lunch,weekday,"Donut, Extra Sauce, Hotdog, Water",6
+2830,2026-01-14T23:59:00Z,dinner,weekday,"Chicken Rice, Iced Tea, Nuggets",6
+2831,2026-01-12T18:54:00Z,dinner,weekend,"Donut, Extra Rice, Hotdog, Water",6
+2832,2026-01-05T15:59:00Z,lunch,weekday,Hotdog,6
+2833,2026-01-12T00:51:00Z,lunch,weekday,"Donut, Water",6
+2834,2026-01-11T02:22:00Z,lunch,weekday,"Burger, Extra Rice",6
+2835,2026-01-03T19:16:00Z,lunch,weekend,"Chicken Rice, Iced Tea",6
+2836,2026-01-03T06:37:00Z,lunch,weekday,"Lumpia, Sisig Rice",6
+2837,2026-01-01T06:01:00Z,dinner,weekday,"Chicken Rice, Extra Rice, Nuggets",6
+2838,2026-01-09T03:22:00Z,lunch,weekday,Fries,6
+2839,2026-01-04T04:28:00Z,lunch,weekend,"Fries, Soda, Spaghetti",6
+2840,2026-01-14T02:35:00Z,lunch,weekend,Chicken Rice,6
+2841,2026-01-02T12:54:00Z,dinner,weekday,Burger,6
+2842,2026-01-06T09:13:00Z,morning,weekend,"Burger, Coffee",6
+2843,2026-01-09T12:25:00Z,morning,weekend,"Donut, Extra Rice, Hotdog",6
+2844,2026-01-07T12:14:00Z,lunch,weekend,"Extra Sauce, Lumpia, Soda",6
+2845,2026-01-01T02:51:00Z,morning,weekday,"Chicken Rice, Extra Rice, Fries",6
+2846,2026-01-13T23:29:00Z,lunch,weekday,"Burger, Water",6
+2847,2026-01-13T22:49:00Z,dinner,weekday,Sisig Rice,6
+2848,2026-01-09T03:27:00Z,morning,weekend,"Burger, Coffee, Fries",6
+2849,2026-01-02T06:56:00Z,morning,weekend,Coffee,6
+2850,2026-01-02T08:26:00Z,lunch,weekend,"Donut, Spaghetti",6
+2851,2026-01-02T14:38:00Z,morning,weekday,"Extra Rice, Spaghetti",6
+2852,2026-01-07T21:42:00Z,dinner,weekday,"Burger, Fries, Sundae, Water",6
+2853,2026-01-02T04:28:00Z,dinner,weekend,Extra Sauce,6
+2854,2026-01-02T07:38:00Z,lunch,weekday,"Iced Tea, Nuggets, Sisig Rice",6
+2855,2026-01-06T16:29:00Z,morning,weekday,"Extra Rice, Hotdog",6
+2856,2026-01-11T21:26:00Z,dinner,weekday,"Burger, Iced Tea",6
+2857,2026-01-07T21:19:00Z,lunch,weekday,"Spaghetti, Water",6
+2858,2026-01-12T01:32:00Z,dinner,weekend,"Extra Sauce, Iced Tea, Sisig Rice",6
+2859,2026-01-11T07:48:00Z,lunch,weekday,"Extra Rice, Nuggets, Spaghetti, Water",6
+2860,2026-01-09T18:04:00Z,dinner,weekday,"Donut, Hotdog, Iced Tea",6
+2861,2026-01-08T15:37:00Z,lunch,weekday,"Lumpia, Sisig Rice, Soda",6
+2862,2026-01-02T07:11:00Z,dinner,weekend,"Chicken Rice, Lumpia",6
+2863,2026-01-12T19:23:00Z,dinner,weekday,Lumpia,6
+2864,2026-01-07T17:33:00Z,lunch,weekend,"Nuggets, Spaghetti, Water",6
+2865,2026-01-13T22:26:00Z,lunch,weekday,Chicken Rice,6
+2866,2026-01-14T04:31:00Z,lunch,weekend,"Chicken Rice, Iced Tea, Nuggets",6
+2867,2026-01-04T23:17:00Z,dinner,weekday,"Hotdog, Iced Tea",6
+2868,2026-01-06T20:35:00Z,morning,weekday,Iced Tea,6
+2869,2026-01-10T11:10:00Z,morning,weekend,"Chicken Rice, Extra Rice, Nuggets, Sundae, Water",6
+2870,2026-01-07T16:35:00Z,morning,weekday,"Burger, Water",6
+2871,2026-01-12T13:32:00Z,lunch,weekday,"Nuggets, Spaghetti",6
+2872,2026-01-06T02:39:00Z,dinner,weekday,"Soda, Sundae",6
+2873,2026-01-12T20:10:00Z,lunch,weekend,"Iced Tea, Sisig Rice",6
+2874,2026-01-03T15:01:00Z,lunch,weekday,"Hotdog, Iced Tea",6
+2875,2026-01-11T05:11:00Z,lunch,weekday,"Donut, Iced Tea",6
+2876,2026-01-07T12:40:00Z,dinner,weekday,"Lumpia, Spaghetti",6
+2877,2026-01-10T12:37:00Z,lunch,weekday,Sisig Rice,6
+2878,2026-01-04T00:17:00Z,lunch,weekday,Fries,6
+2879,2026-01-14T20:27:00Z,lunch,weekday,"Chicken Rice, Fries, Soda",6
+2880,2026-01-04T01:30:00Z,lunch,weekend,"Iced Tea, Nuggets, Sisig Rice",6
+2881,2026-01-05T00:30:00Z,dinner,weekday,"Iced Tea, Nuggets, Sisig Rice",6
+2882,2026-01-10T17:01:00Z,lunch,weekday,"Iced Tea, Nuggets",6
+2883,2026-01-08T03:41:00Z,lunch,weekday,"Spaghetti, Water",6
+2884,2026-01-07T08:10:00Z,morning,weekday,"Coffee, Hotdog, Lumpia",6
+2885,2026-01-09T09:49:00Z,morning,weekday,Burger,6
+2886,2026-01-10T20:04:00Z,morning,weekend,"Coffee, Fries, Sisig Rice",6
+2887,2026-01-02T16:36:00Z,lunch,weekday,Hotdog,6
+2888,2026-01-12T20:41:00Z,lunch,weekday,"Sisig Rice, Water",6
+2889,2026-01-07T00:52:00Z,lunch,weekend,"Fries, Sisig Rice, Soda",6
+2890,2026-01-14T21:48:00Z,lunch,weekday,"Chicken Rice, Extra Rice, Nuggets, Soda",6
+2891,2026-01-07T19:53:00Z,morning,weekday,"Coffee, Hotdog",6
+2892,2026-01-07T12:53:00Z,dinner,weekend,"Chicken Rice, Extra Sauce, Soda",6
+2893,2026-01-12T00:11:00Z,lunch,weekday,"Chicken Rice, Coffee",6
+2894,2026-01-08T05:27:00Z,dinner,weekend,"Iced Tea, Lumpia, Sisig Rice",6
+2895,2026-01-04T18:57:00Z,lunch,weekend,"Donut, Hotdog, Nuggets, Soda",6
+2896,2026-01-09T00:37:00Z,lunch,weekend,Water,6
+2897,2026-01-08T13:02:00Z,dinner,weekday,"Chicken Rice, Extra Sauce, Iced Tea, Nuggets",6
+2898,2026-01-01T23:05:00Z,lunch,weekday,Burger,6
+2899,2026-01-02T17:47:00Z,morning,weekday,"Extra Sauce, Lumpia, Spaghetti, Water",6
+2900,2026-01-10T16:11:00Z,morning,weekday,"Coffee, Donut, Extra Sauce, Hotdog",6
+2901,2026-01-11T23:58:00Z,lunch,weekday,"Burger, Extra Sauce, Soda",6
+2902,2026-01-11T06:59:00Z,lunch,weekday,Chicken Rice,6
+2903,2026-01-03T04:05:00Z,morning,weekend,"Coffee, Hotdog",6
+2904,2026-01-02T08:11:00Z,lunch,weekday,"Iced Tea, Lumpia",6
+2905,2026-01-12T02:54:00Z,dinner,weekday,"Extra Rice, Hotdog, Iced Tea",6
+2906,2026-01-10T16:29:00Z,lunch,weekday,Sisig Rice,6
+2907,2026-01-12T22:29:00Z,lunch,weekday,"Burger, Extra Sauce, Fries",6
+2908,2026-01-09T10:57:00Z,lunch,weekday,"Chicken Rice, Iced Tea, Lumpia",6
+2909,2026-01-05T19:01:00Z,lunch,weekday,Sisig Rice,6
+2910,2026-01-01T03:03:00Z,dinner,weekend,"Donut, Extra Rice, Sisig Rice, Soda",6
+2911,2026-01-08T20:23:00Z,lunch,weekday,"Chicken Rice, Donut, Iced Tea",6
+2912,2026-01-06T19:07:00Z,lunch,weekend,Sisig Rice,6
+2913,2026-01-14T11:24:00Z,lunch,weekday,"Chicken Rice, Donut, Iced Tea, Nuggets",6
+2914,2026-01-04T06:16:00Z,lunch,weekend,"Chicken Rice, Extra Sauce, Fries",6
+2915,2026-01-13T17:54:00Z,morning,weekend,"Coffee, Nuggets, Spaghetti",6
+2916,2026-01-07T07:40:00Z,lunch,weekend,"Chicken Rice, Extra Rice, Fries",6
+2917,2026-01-01T13:48:00Z,dinner,weekend,Chicken Rice,6
+2918,2026-01-01T05:49:00Z,dinner,weekend,"Extra Sauce, Hotdog, Soda",6
+2919,2026-01-11T21:27:00Z,morning,weekday,"Chicken Rice, Coffee, Extra Rice",6
+2920,2026-01-04T22:54:00Z,lunch,weekend,"Hotdog, Nuggets, Soda",6
+2921,2026-01-10T13:08:00Z,lunch,weekend,"Iced Tea, Sisig Rice, Sundae",6
+2922,2026-01-08T04:50:00Z,dinner,weekday,"Lumpia, Sisig Rice, Water",6
+2923,2026-01-02T09:34:00Z,dinner,weekday,Fries,6
+2924,2026-01-01T01:45:00Z,morning,weekend,"Coffee, Extra Sauce, Fries, Sisig Rice",6
+2925,2026-01-01T10:58:00Z,lunch,weekday,"Chicken Rice, Extra Rice, Lumpia, Sundae",6
+2926,2026-01-04T00:29:00Z,dinner,weekend,"Hotdog, Nuggets, Water",6
+2927,2026-01-11T00:04:00Z,lunch,weekday,"Extra Sauce, Hotdog, Iced Tea",6
+2928,2026-01-13T05:47:00Z,lunch,weekday,"Chicken Rice, Extra Sauce, Iced Tea",6
+2929,2026-01-07T02:52:00Z,lunch,weekend,"Fries, Sisig Rice",6
+2930,2026-01-13T19:53:00Z,morning,weekend,"Chicken Rice, Iced Tea, Sundae",6
+2931,2026-01-09T03:31:00Z,lunch,weekday,"Nuggets, Sisig Rice, Water",6
+2932,2026-01-06T13:01:00Z,lunch,weekday,Burger,6
+2933,2026-01-10T13:54:00Z,lunch,weekday,"Coffee, Sisig Rice",6
+2934,2026-01-13T22:11:00Z,lunch,weekday,"Chicken Rice, Iced Tea, Nuggets",6
+2935,2026-01-01T00:27:00Z,dinner,weekday,"Lumpia, Spaghetti",6
+2936,2026-01-11T17:07:00Z,lunch,weekday,"Donut, Extra Rice, Hotdog, Nuggets, Water",6
+2937,2026-01-10T02:23:00Z,lunch,weekday,"Chicken Rice, Lumpia, Soda",6
+2938,2026-01-14T20:20:00Z,dinner,weekend,"Iced Tea, Nuggets, Sisig Rice",6
+2939,2026-01-10T21:47:00Z,morning,weekday,Soda,6
+2940,2026-01-10T01:28:00Z,morning,weekday,"Burger, Coffee",6
+2941,2026-01-12T12:52:00Z,lunch,weekend,"Burger, Extra Sauce, Lumpia",6
+2942,2026-01-11T05:54:00Z,lunch,weekday,"Fries, Spaghetti, Water",6
+2943,2026-01-02T19:41:00Z,lunch,weekend,"Fries, Sisig Rice",6
+2944,2026-01-01T21:45:00Z,morning,weekday,Soda,6
+2945,2026-01-05T01:36:00Z,morning,weekday,"Fries, Spaghetti",6
+2946,2026-01-13T04:10:00Z,lunch,weekday,"Hotdog, Iced Tea",6
+2947,2026-01-12T21:55:00Z,morning,weekday,"Coffee, Hotdog",6
+2948,2026-01-07T20:55:00Z,lunch,weekday,"Burger, Sundae, Water",6
+2949,2026-01-05T08:39:00Z,lunch,weekday,Soda,6
+2950,2026-01-05T05:25:00Z,lunch,weekend,"Chicken Rice, Donut, Extra Sauce",6
+2951,2026-01-11T12:33:00Z,lunch,weekday,"Donut, Nuggets, Spaghetti",6
+2952,2026-01-14T13:04:00Z,lunch,weekend,"Fries, Hotdog, Iced Tea",6
+2953,2026-01-04T20:50:00Z,lunch,weekday,"Iced Tea, Nuggets",6
+2954,2026-01-13T01:13:00Z,lunch,weekday,Sisig Rice,6
+2955,2026-01-13T15:53:00Z,lunch,weekday,Soda,6
+2956,2026-01-10T03:03:00Z,dinner,weekend,"Chicken Rice, Extra Rice, Nuggets, Water",6
+2957,2026-01-08T05:32:00Z,lunch,weekday,"Spaghetti, Water",6
+2958,2026-01-11T13:25:00Z,lunch,weekday,Water,6
+2959,2026-01-02T19:58:00Z,lunch,weekday,"Chicken Rice, Fries, Iced Tea",6
+2960,2026-01-13T13:29:00Z,lunch,weekday,Sundae,6
+2961,2026-01-01T16:52:00Z,lunch,weekday,"Extra Rice, Nuggets, Water",6
+2962,2026-01-14T17:52:00Z,morning,weekday,Sisig Rice,6
+2963,2026-01-11T16:47:00Z,dinner,weekend,"Lumpia, Water",6
+2964,2026-01-02T08:39:00Z,dinner,weekday,Extra Sauce,6
+2965,2026-01-04T07:43:00Z,lunch,weekday,"Sisig Rice, Water",6
+2966,2026-01-03T05:02:00Z,dinner,weekend,"Nuggets, Sisig Rice, Sundae",6
+2967,2026-01-11T05:57:00Z,lunch,weekday,Sisig Rice,6
